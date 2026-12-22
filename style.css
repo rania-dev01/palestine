@@ -1,0 +1,907 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+span{
+  font-family: "Tajawal", sans-serif
+}
+.heroSection{
+    background-image: url(../css/1796460810107nnn.jpg);
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    width: 100%;
+    height: 100vh;
+    position: relative;
+}
+.layout , .layout2 {
+    background-color: rgba(0, 0, 0,0.5 );
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left:    0;
+}
+.header{
+    width: 100%;
+    height: 47px;
+    background-color:rgb(52,76,56);
+    z-index: 25;
+    position: fixed;
+    top: 0;  
+}
+.links li {
+    list-style: none;
+    display: inline-block;
+    float: right;
+    font-size: 18.5px;
+   margin-top: -45px;
+    padding: 21px;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.links li a{
+    text-decoration: none;
+    color: #faf0db;
+    position: relative;
+}
+/* تبع العنوان  font-family: "Fontdiner Swanky", serif; */
+.links li a::after{
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 2px;
+    background-color: #faf0db;
+    left: 0;
+    bottom: -5px;
+}
+.links li a:hover::after{
+    width: 100%;
+    transition: 1s;
+}
+.title{
+     color: #f7e8ca;
+     text-align: center;
+     font-weight:700px ;
+     font-size: 65px;
+     margin-top: 205px;
+     /* font-family:  "Fontdiner Swanky", serif; */
+  font-family: "Noto Sans Cypro Minoan", sans-serif;
+}
+.hero{
+    color: #f8ecd6;
+    font-size: 18px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    line-height: 35px;
+    display: block;
+}
+.btn1{
+    background-color:rgb(52,76,56) ;
+    color: #f7e8ca;
+    border:1.5px solid #f7e8ca ;
+    height: 35px;
+    font-size: 18px;
+    border-radius: 5px;
+    margin-top: 10px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.btn2{
+     background-color:rgb(52,76,56) ;
+    color: #f7e8ca;
+    border:1.5px solid #f7e8ca ; ;
+    height: 35px;
+    font-size: 18px;
+    border-radius: 5px;
+    margin-top: 10px;
+   font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+   margin-left: 10px;
+}
+.main{
+    position: absolute;
+    top:50%;
+    left:50%;
+    transform: translate(-50% ,-80%);
+    text-align: center;
+}
+.main-b:hover{
+    opacity: 0.8;
+    cursor: pointer;
+    width: 150px;
+}
+.main-b{
+     width: 150px;
+}
+.input{
+    width: 200px;
+    height: 28px;
+    background-color:   #faf0db;
+    position: absolute;
+    margin-top: -26.5px;
+    border-radius: 15px;
+    border: none;
+    margin-left: 60px;
+}
+.dropdown {
+    position: relative;
+}
+
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+
+    background-color:  #faf0db;
+    width: 144px;
+    padding: 5px;
+    border-radius: 20px;
+    list-style: none;
+    z-index: 1000;
+}
+
+.dropdown:hover .dropdown-menu {
+    display: block;
+}
+
+.dropdown-menu li {
+    display: block;
+    margin: 0;
+}
+
+.dropdown-menu li a {
+    color: #536B50;
+    text-decoration: none;
+    font-size: 18px;
+    padding: 0px;
+    position: relative;
+}
+.dropdown-menu li a::after{
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 2px;
+    background-color: #536B50;
+    left: 0;
+    bottom: -5px;
+}
+.dropdown-menu li a:hover::after{
+    transition: 1s;
+    width: 100%;}
+/* السكشن التاني */
+.heritage{
+    background-color: #e8dcc5;
+        width: 100%;
+    height: 100vh;
+    position: relative;
+}
+.content{
+     text-align: center;
+    position: absolute;
+overflow: auto;
+top: 50%;
+left: 50%;
+transform: translate(-50%,-50%);
+ width: 900px;  
+
+}
+.welcome{
+    font-size: 50px;
+   font-family: "Noto Sans Cypro Minoan", sans-serif;
+    color: #7a263a;
+}
+.line{
+    width: 200px;
+    height: 4px;
+    background-color: #536B50;
+    border-radius: 10px;
+    margin: 10px auto 30px;
+
+}
+.heritage-content{
+    float: left;
+    border-radius: 10px;
+    border: 1px solid #536B50 ;
+    width: 270px;
+    height: 250px;
+    margin-left: 20px;
+    margin-top: 35px;
+    text-align: center;
+    position: relative;
+}
+.heritage-content i{
+    font-size: 50px;
+    color: #7a263a;
+    margin-top: 25px;
+}
+h3{
+    color: #536B50;
+    font-size: 26px;
+    font-weight: bold;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin-top: 10px;
+}
+.p-heritage{
+    color: #7a263a;
+    font-size: 15px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin-top: -8px;
+}
+.span-heritage{
+ color: #536B50;
+    font-size: 20px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.heritage-content::after{
+      content: "";
+    position: absolute;
+    width: 0;
+    height: 0;
+    background-color:#8a9a62;
+    left: 0;
+    top: 0;
+}
+.heritage-content:hover::after{
+     width: 100%;
+    transition: 1s;
+    height: 100%;
+    opacity: 0.5;
+}
+.continer3{
+     background-image: url(../css/WhatsApp\ Image\ 2026-12-11\ at\ 2.17.30\ PM.jpeg);
+      background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+        width: 100%;
+    height: 110vh;
+    position: relative;
+}
+.layout2{
+     background-color: rgba(0, 0, 0,0.6 );
+}
+.h3-work{
+    font-size: 50px;
+    font-weight: bold;
+    font-family: "Noto Sans Cypro Minoan", sans-serif;
+    color: #e8dcc5;
+    margin-left: 600px;
+    margin-top: 50px;
+}
+.line-work{
+     width: 170px;
+    height: 4px;
+    background-color: #374235;
+    border-radius: 10px;
+    margin-left: 660px;
+    margin-top: 10px;
+}
+.all,.content-s4{text-align: center;}
+.all div, .content-s4 div {
+    width: 150px;
+    height: 250px;
+    display: inline-block;
+    margin: 10px;
+    border-radius: 10px;
+    background-size: cover;
+    background-position: center;
+    padding-left: 300px;
+    margin-top: 30px;
+    position: relative;
+    overflow: hidden;
+    
+}
+.div1{
+    background-image: url(../css/olive.jpeg);
+}
+.div2{
+    background-image: url(../css/city.jpeg);
+}
+.div3{
+    background-image: url(../css/dapka.jpeg);
+}
+.div4{
+    background-image: url(../css/tatreez.jpeg);
+}
+.div5{
+    background-image: url(../css/food2.jpeg);
+}
+.div6{
+    background-image: url(../css/craft.jpeg);
+}
+.all div::after{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.3);
+    opacity: 0;
+    transition: 0.5s;
+}
+.all div:hover::after {
+    opacity: 1;
+}
+.all div span {
+    opacity: 0;
+    transition: 0.5s;
+    position: absolute;
+    bottom: 34px;
+    left: 25px;
+   background-color: #eadbc0;
+   border-radius: 10px;
+   width: 150;
+    z-index: 2;
+    font-weight: bold;
+    color: #7a263a;
+}
+
+.all div:hover span {
+    opacity: 1;
+}
+.all div i{
+     opacity: 0;
+    transition: 0.5s;
+    position: absolute;
+    bottom: 10px;
+    left: 73px;
+    color: #eadbc0;
+    z-index: 2;
+    font-weight: bold;
+    font-size: 20px;
+}
+.all div:hover i{
+    opacity: 1;
+}
+.sec4{
+background-color: #e8dcc5;
+        width: 100%;
+    height: 100vh;
+    position: relative;
+
+}
+.line-offer{
+     width: 170px;
+    height: 4px;
+    background-color:#7a263a;
+    border-radius: 10px;
+    margin-left: 660px;
+    margin-top: 18px;
+}
+.offer{
+    font-size: 50px;
+   font-family: "Noto Sans Cypro Minoan", sans-serif;
+    color:rgb(52,76,56);
+    margin-left: 590px;
+}
+.content-s4 div{
+border: 2px solid #7a263a;
+margin: 10px;
+padding: 0px;
+width: 250px;
+}
+.content-s4 i{
+    color: rgb(52,76,56);
+    font-size: 30px;
+    margin-top: 15px;
+    margin-left: -185px;
+}
+.content-s4 h3{
+    color: #7a263a;
+
+}
+.content-s4 p{
+    padding: 7px;font-size: 16px;font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; margin-top: 5px;
+    color:#536B50;
+}
+.content-s4 div::after{ content: "";
+    position: absolute;
+    width: 0;
+    height: 0;
+    background-color:#8a9a62;
+    left: 0;
+    top: 0;
+}
+.content-s4 div:hover::after{
+    width: 100%;
+    transition: 1s;
+    height: 100%;
+    opacity: 0.5;
+}
+.sec5{
+    width: 100%;
+    height: 100vh;
+    background-color: #e8dcc5;
+padding-top: 150px;
+padding-left: 40px;
+overflow: auto;}
+.why{
+font-size: 50px;
+color: rgb(52,76,56);
+font-family: "Noto Sans Cypro Minoan", sans-serif;
+}
+.sec5 p{
+ font-size: 15px;font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color:#6a8966;
+}
+    .sec5 span{
+        display: block;
+       margin-top: -22px;
+        margin-left:20px ;
+        color: rgb(52,76,56);
+        font-size: 20px;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    }
+    .photo{
+        float: right;
+        width: 310px;
+        height: 480px;
+        margin-top: -370px;
+        margin-right: 140px;
+border-radius: 10px;
+    }
+    .circle{
+        overflow: auto;
+        text-align: center;
+        width: 100px;
+        height: 100px;
+        margin-left: 1120px;
+        margin-top: 15px;
+    }
+    .circle div{
+        background-color: rgb(153, 153, 153);
+    }
+   .circle div:hover{
+    background-color: #7a263a;
+   }
+   .sec6{
+     width: 100%;
+    height: 50vh;
+    background-color: #e8dcc5;
+   }
+   .carpet{
+    width: 100%;
+    height: 50vh;
+    background-image: url(../css/carpet.jpeg);
+      background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+   }
+   .stats {
+    text-align: center;
+    padding: 35px;
+}
+
+.stats div {
+    display: inline-block;
+    width: 20%;
+    color: white;
+}
+
+.stats i {
+    font-size: 35px;
+    color: #e8dcc5;
+    margin-top: 70px;
+}
+
+.stats h3 {
+    font-size: 30px;
+    margin: 5px;
+    color: #e8dcc5;
+}
+
+.stats p {
+    font-size: 20px;
+    font-weight: 100;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: #e8dcc5;
+    margin: 0;}
+    .sec7{
+        width: 100%;
+        height: 100vh;
+        background-color: #e8dcc5;
+    }
+    .content-s7{
+        overflow: auto;
+        text-align: center;
+        width: 100%;
+        height: 100vh;
+        padding-left: 270px;
+    }
+    .price{
+        margin-top: 50px;
+        color: #7a263a;
+        font-size: 45px;
+      font-family: "Noto Sans Cypro Minoan", sans-serif;
+      margin-left: -289px;
+    }
+    .first1 ,.second2,.third3{
+        width: 300px;
+        height: 350px;
+        border: 2px solid #536B50;
+        border-radius: 10px;
+        float: left;
+        margin-top: 70px;
+        margin-left: 24px;
+         position: relative;
+    }
+     .first1 h5 ,.second2 h5,.third3 h5{
+        color: #7a263a;
+        text-align: center;
+        padding: 15px;
+        font-size: 18px;
+        font-weight: bold;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        text-transform: uppercase;
+     }
+     .c1-sec7 ,.c2-sec7,.c3-sec7{
+        width: 100px;height: 100px; border-radius: 50px;
+        border: 2px solid #536B50;
+        margin: auto;
+     }
+     .first1 span,.second2 span,.third3 span{
+        color: #7a263a;
+        line-height: 20px;
+        font-size:17px ;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+     }
+     .btn-price{
+        width: 130px;
+        height: 40px;
+        border: 2px solid #536B50;
+        border-radius: 10px;
+        background-color:#e8dcc5 ;
+        color: #7a263a;
+        font-size: 25px;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        z-index: 5;
+        position: absolute;
+        margin-left: -63px;
+     }
+    .content-s7 div::after{
+        content: "";
+    position: absolute;
+    width: 100%;
+    height: 0;
+    background-color:#8a9a62;
+    left: 0;
+    top: 0;
+    }
+    .content-s7 div:hover::after{
+          width: 100%;
+    transition: 1s;
+    height: 100%;
+    opacity: 0.5;
+    }
+    .c1-sec7, .c2-sec7, .c3-sec7 {
+    position: relative;
+    z-index: 10;
+}
+   .sec-8{
+     width: 100%;
+    height: 55vh;
+    background-color: #e8dcc5;
+   }
+   .tree{
+    width: 100%;
+    height: 55vh;
+    background-image: url(../css/WhatsApp\ Image\ 2026-12-16\ at\ 12.03.12\ PM.jpeg);
+      background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    position: relative;
+   }
+   .layout3{
+     background-color: rgba(0, 0, 0,0.65);
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    overflow: auto;
+    flex-wrap: wrap;
+   }
+   .pa{
+    float: left;
+    width :100px;
+    height: 100px;
+    border-radius: 50px;
+    margin-top: 100px;
+    margin-left: 300px;
+   }
+   .ma{
+     float: left;
+    width :100px;
+    height: 100px;
+    border-radius: 50px;
+    margin-top: 100px;
+    margin-left: 400px;
+   }
+   .span-pa, .span-ma {
+    display: inline-block;
+    font-size: 20px;
+    color: #e8dcc5;
+    margin-top: 120px;
+    vertical-align: middle;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.jop, .jop2 {
+    display: inline-block;
+    font-size: 18px;
+    color: #71886e;
+    margin-top: 140px;
+    margin-left: -100px;
+    vertical-align: middle;
+     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.span-ma{
+    margin-left: 350px;
+    margin-top: 105px;
+}
+.span-pa{
+    margin-left: -470px;
+    margin-top: 105;
+}
+.jop{
+    margin-top: 150px;
+    margin-left: -130px;
+}
+.jop2{
+    margin-top: 150px;
+    margin-left: -155px;
+}
+.p1{order:1;
+    display: inline-block;
+    color: #e8dcc5;
+    font-size: 15px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    width: 400px;
+    margin-top:-12px;
+    margin-left:400px;
+}
+.p2{order: 2;
+    display: inline-block;
+    color: #e8dcc5;
+    font-size: 15px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    width: 400px;
+    margin-left: 130px;
+}
+.continer8{
+    width: 100%;
+    margin: auto;
+    background-color: #e8dcc5;
+    height: 100vh;
+    text-align: center;
+}
+.continer88{
+    width: 80%;
+    margin: auto;
+}
+.team-parent{
+    overflow: auto;
+    padding-top: 30px;
+}
+.team-item{
+    float: left;
+    background-color: rgb(52,76,56);
+    padding: 20px 14px;
+    width: 30%;
+    text-align: center;
+    height: 500px;
+    border-radius: 10px;
+    position: relative;
+}
+.our-team{
+    color: rgb(52,76,56);
+    font-size: 50px;
+    font-family: "Noto Sans Cypro Minoan", sans-serif;
+    padding-top: 70px;
+}
+.line9{
+     width: 110px;
+    height: 4px;
+    background-color: #7a263a;
+    border-radius: 10px;
+    margin-left: 710px;
+    margin-top: 17px;
+}
+.team-img{
+    width: 90%;
+    margin: auto;
+    height: 80%;
+    position: relative;margin-top: 7px;
+}
+.team-img img{
+    width: 100%;
+    height: 100%;
+    border-radius: 5px;
+}
+.team-2{
+    margin: 0px 5%;
+}
+.team-icon{
+    position: absolute;
+   top: 0;left: 0;bottom: 0;right: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    visibility: hidden;
+}
+.team-item:hover  .team-icon{
+    visibility: visible;
+}
+.team-icon a{
+    display: block;
+    width: 40px;
+    height: 40px;
+    background-color: #e8dcc5;
+    color: #374235;
+    margin-left: auto;
+    font-size: 25px;
+}
+.team-icon i{
+    line-height: 40px;
+}
+.team-info h2{
+    margin-top: 15px;
+    color:#e8dcc5;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.team-info p{
+    margin-top:5px;
+    margin-left: 109px;
+    color: rgba(232, 220, 197,0.4);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    z-index: 20;
+    position: absolute;
+}
+.team-item::after{
+   content: "";
+    position: absolute;
+    width: 100%;
+    height: 0;
+    background-color:rgb(138, 154, 98,0.4);
+    left: 0;
+    top: 0;
+}
+.team-item:hover::after{
+     width: 100%;
+    transition: 1s;
+    height: 100%;
+    opacity: 0.5;}
+    .team-item:hover p{
+color: #e8dcc5;
+    }
+   .team-item:hover h2{
+color:rgba(232, 220, 197,0.4);}
+.continer9{
+    width: 100%;
+    margin: auto;
+    background-color: #e8dcc5;
+    height: 120vh;
+    text-align: center;
+}
+.continer99{
+    width: 80%;
+    margin: auto;}
+    .our-keeper{
+    color: #7a263a;
+    font-size: 50px;
+    font-family: "Noto Sans Cypro Minoan", sans-serif;
+    padding-top: 70px;
+}
+.line10{
+     width: 150px;
+    height: 4px;
+    background-color: #536B50;
+    border-radius: 10px;
+    margin-left: 680px;
+    margin-top: 17px;
+}
+.keeper-parent{
+    overflow: auto;
+    padding-top: 30px;
+    position: relative;
+}
+.keeper-item{
+     float: left;
+    border: 2px solid #7a263a;
+    border-radius: 10px;
+    padding: 20px 14px;
+    width: 30%;
+    text-align: center;
+    height: 530px;
+    border-radius: 10px;
+    position: relative;
+}
+.keeper-2{
+    margin: 0px 5%; 
+}
+.keeper{
+    font-size: 20px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: #536B50;
+}
+.keeper-item i{
+color: #7a263a;
+font-size: 20px;
+padding: 7px;
+}
+.h3-keeper{
+    color: #374235;
+}
+.p-keeper{
+    margin-top: 15px;
+    color: #536B50;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.btn-k{
+    width: 150px;
+    border: none;
+    color: #374235;
+    font-size: 20px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background: none;
+    margin-top: 20px;
+}
+.keeper-item::after{
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 0;
+    background-color:rgba(122, 38, 58,0.4);
+    left: 0;
+    top: 0;
+}
+.keeper-item:hover::after{
+    width: 100%;
+    transition: 1s;
+    height: 100%;
+    opacity: 0.5;
+}
+.keeper-item:hover p{
+    color:#374235 ;
+}
+.keeper-item:hover h3{
+     color: #536B50;
+}
+.keeper-item:hover span{
+    color: #374235;
+}
+.keeper-item:hover button{
+color: #536B50;
+}
+.keeper-item img{
+    position: relative;
+    z-index: 5;
+}
+.final{
+    width: 100%;
+    height: 50vh;
+    background-color: #536B50;
+    text-align: center;
+}
+ .social{
+    text-align: center;
+    margin-top: 15px;
+}
+
+.social i {
+    width: 60px;
+    height: 60px;
+    background-color:#e8dcc5;
+    color:#374235;
+    border-radius: 50%;
+    text-align: center;
+    line-height: 60px;
+    font-size: 25px;
+    cursor: pointer;
+    margin: 3px;
+}
+.final p{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color:rgba(232, 220, 197,0.4) ;
+    margin-top: 10px;
+}
+
+
